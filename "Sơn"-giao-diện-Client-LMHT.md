@@ -1,0 +1,120 @@
+Tương tự như mod skin, việc thay đổi/tinh chỉnh giao diện Client chỉ bạn có thể nhìn thấy.<br>
+Tuy nhiên nó thực sự hữu ích cho những ai thích cá nhân hóa, hay chơi trực tiếp cùng bạn bè... 😎
+
+Bạn cứ xem Client như là một trang web, và ta chỉ cần dùng **CSS** là có thể thay đổi giao diện dễ dàng. Nếu bạn không biết CSS là gì? không sao, hãy sử dụng các theme có sẵn. Nhưng mình vẫn khuyến khính bạn nên tìm hiểu về nó, nó có liên quan đến lập trình và có thể giúp bạn chơi game giỏi hơn đấy 🐧
+
+Đây là các theme có sẵn mình tìm được:
+- https://github.com/nomi-san/league-loader/issues/4
+- https://github.com/PrincessAkira/league-launcher-theme
+
+<br>
+
+## Chuẩn bị
+
+Tải file ZIP bản mới nhất của **League Loader** [tại đây](https://github.com/nomi-san/league-loader/releases).
+
+Giải nén file và chạy **League Loader.exe**
+
+> Nếu bị Windows Defender hoặc Antivirus chặn thì bạn nên thêm nó vào loại trừ (exclusion).
+
+Tiếp theo chọn thư mục đến Client LMHT.
+
+> Nếu bạn mở sẵn Client thì nó tự động nhận biết đường dẫn.
+
+Nhấn INSTALL để tích hợp plugins vào là xong.
+
+<p align="center">
+  <img src="https://i.imgur.com/mDihNl7.png">
+</p>
+
+Ngoài ra tool cũng hỗ trợ tiếng Việt, bạn chỉ cần nhấn vào chữ **[Tiếng Việt]** bên góc.
+
+<br>
+
+> Ta có 2 cách làm khác nhau, mỗi cái có ưu điểm riêng nhưng nên chọn cách 1 cho dễ thực hiện.
+
+## Cách 1 - Thêm CSS vào thư mục plugins
+
+Okay, mình sẽ ví dụ với file theme này: https://webdevtestbutch.000webhostapp.com/assets/Noxius.css
+
+Bạn tải nó về và đổi tên thành **`theme.css`**.
+> Lưu ý nếu mở trên trình duyệt và chỉ hiện nội dung của file thì hãy nhấn Ctrl+S để lưu.
+
+Đầu tiên bạn copy file **theme.css** lúc nãy vào thư mục **plugins**.
+
+Tiếp theo tạo một file có tên là **theme.js** rồi dán đoạn code sau:
+
+```js
+function insertCss(css) {
+    const style = document.createElement('style')
+    style.textContent = css
+    document.body.append(style)
+}
+
+window.addEventListener('load', () => {
+    insertCss(require('./theme.css'))
+})
+```
+
+Lưu code xong và chỉ việc chạy Client để nó tải theme.
+
+<br>
+<p align="center">
+  <img src="https://i.imgur.com/8QzeZcS.png">
+</p>
+<br>
+
+Nếu bạn muốn dùng file CSS khác, bạn chỉ cần sửa trong đoạn `require('./theme.css')`.
+
+<br>
+
+## Cách 2 - Host CSS trên server
+
+> Ưu điểm của cách này là dành cho nhưng ai muốn update theme lâu dài.
+
+Đầu tiên bạn chỉ việc đưa file theme CSS của bạn lên một hosting bất kỳ hỗ trợ host file tĩnh. Mình sẽ không hướng dẫn chi tiết phần này, bạn có thể Google để tìm hiểu nhé.
+
+Sau khi host xong, ta sẽ có được link đến file theme, tại đây dùng file theme ở cách trên, nó có sẵn link rồi<br>https://webdevtestbutch.000webhostapp.com/assets/Noxius.css.
+
+Tiếp theo tạo một file **theme.js** và thêm đoạn code sau vào:
+
+```js
+function addCss(filename) {
+  const style = document.createElement('link')
+  style.href = filename
+  style.type = 'text/css'
+  style.rel = 'stylesheet'
+  document.body.append(style)
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+  addCss('https://webdevtestbutch.000webhostapp.com/assets/Noxius.css')
+})
+```
+
+Lưu code và chạy Client là xong.
+
+<br>
+
+## Bonus: dành cho những ai thích vọc vạch
+
+League Loader hỗ trợ mở DevTools có sẵn trong Client, đây là công cụ cực mạnh hỗ trợ tùy chỉnh mọi thứ trên giao diện web (giống với F12 trên trình duyệt vậy).
+
+Bạn chỉ việc nhấn tổ hợp **`Ctrl Shift I`** hoặc phím **`F12`** trên Client. Nếu nó không mở (thường là do bạn vừa click vào các event trên trang chủ) thì sử dụng nút **Show DevTools** trong cài đặt nhé.
+
+<br>
+
+<p align="center">
+  <img src="https://i.imgur.com/7zKYBZP.png">
+</p>
+
+<br>
+
+Chỉ cần nhấn mũi tên trong DevTools và đi chuột vào các thành phần giao diện trên Client rồi click vào là có thể thay đổi nội dung nhanh chóng.
+Kết hợp với kiến thức JavaScript và CSS, bạn có thể tự tạo thêm một plugin mới để tự động hóa việc tùy biến theme.
+
+<br>
+
+### Chúc bạn thành công!
+
+<br>
