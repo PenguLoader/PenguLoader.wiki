@@ -131,6 +131,12 @@ Kết hợp với kiến thức JavaScript và CSS, bạn có thể tự tạo t
 
 <br>
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/38210249/212450305-2822ef64-dfb6-4e23-a568-48836f7099ba.png">
+</p>
+
+<br>
+
 ### Chúc bạn thành công!
 
 <br>
