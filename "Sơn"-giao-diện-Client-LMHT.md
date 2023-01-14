@@ -1,7 +1,7 @@
 Tương tự như mod skin, việc thay đổi/tinh chỉnh giao diện Client chỉ bạn có thể nhìn thấy.<br>
 Tuy nhiên nó thực sự hữu ích cho những ai thích cá nhân hóa, hay chơi trực tiếp cùng bạn bè... 😎
 
-Bạn cứ xem Client như là một trang web, và ta chỉ cần dùng **CSS** là có thể thay đổi giao diện dễ dàng. Nếu bạn không biết CSS là gì? không sao, hãy sử dụng các theme có sẵn. Nhưng mình vẫn khuyến khính bạn nên tìm hiểu về nó, nó có liên quan đến lập trình và có thể giúp bạn chơi game giỏi hơn đấy 🐧
+Bạn cứ xem Client như là một trang web, và ta chỉ cần dùng **CSS** là có thể thay đổi giao diện dễ dàng. Nếu bạn không biết CSS là gì? không sao, hãy sử dụng các theme có sẵn. Nhưng mình vẫn khuyến khích bạn nên tìm hiểu về nó, nó có liên quan đến lập trình và có thể giúp bạn chơi game giỏi hơn đấy 🐧
 
 Đây là các theme có sẵn mình tìm được:
 - https://github.com/nomi-san/league-loader/issues/4
