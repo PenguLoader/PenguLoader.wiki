@@ -96,6 +96,22 @@ Lưu code và chạy Client là xong.
 
 <br>
 
+## Bạn muốn chèn hình ảnh tự thiết kế ư?
+
+Khi tinh chỉnh theme, bạn sẽ quan tâm khá nhiều đến các hình ảnh được hiển thị. Tại đây chỉ có thể dùng link hình ảnh đã host (như cách 2) hoặc từ các trang web trên mạng.
+
+Bạn có bao giờ copy ảnh và dán vào [Imgur](https://imgur.com/) chưa 😀
+
+<br>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/38210249/212449473-6a8f95fa-c438-4b48-841f-0458c9e3dac3.png">
+</p>
+<br>
+
+> Ngoài ra bạn cũng có thể sử dụng các dịch vụ khác tương tự Imgur hoặc Discord nhưng không đảm bảo chất lượng ảnh đâu nhé.
+
+<br>
+
 ## Bonus: dành cho những ai thích vọc vạch
 
 League Loader hỗ trợ mở DevTools có sẵn trong Client, đây là công cụ cực mạnh hỗ trợ tùy chỉnh mọi thứ trên giao diện web (giống với F12 trên trình duyệt vậy).
