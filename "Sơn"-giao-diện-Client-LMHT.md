@@ -87,7 +87,7 @@ function addCss(filename) {
   document.body.append(style)
 }
 
-window.addEventListener('DOMContentLoaded', () => {
+window.addEventListener('load', () => {
   addCss('https://webdevtestbutch.000webhostapp.com/assets/Noxius.css')
 })
 ```
