@@ -6,6 +6,7 @@ Bạn cứ xem Client như là một trang web, và ta chỉ cần dùng **CSS**
 Đây là các theme có sẵn mình tìm được:
 - https://github.com/nomi-san/league-loader/issues/4
 - https://github.com/PrincessAkira/league-launcher-theme
+- https://github.com/rumi-chan/Irelia-Theme
 
 <br>
 
