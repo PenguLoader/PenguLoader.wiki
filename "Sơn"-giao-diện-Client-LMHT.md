@@ -5,7 +5,7 @@ Tuy nhiên nó thực sự hữu ích cho những ai thích cá nhân hóa, hay 
 
 Bạn cứ xem Client như là một trang web, và ta chỉ cần dùng **CSS** là có thể thay đổi giao diện dễ dàng. Nếu bạn không biết CSS là gì? không sao, hãy sử dụng các theme có sẵn. Nhưng mình vẫn khuyến khích bạn nên tìm hiểu về nó, nó có liên quan đến lập trình và có thể giúp bạn chơi game giỏi hơn đấy 🐧
 
-Đây là các theme có sẵn mình tìm được:
+Đây là các theme tìm được:
 - https://github.com/nomi-san/league-loader/issues/4
 - https://github.com/PrincessAkira/league-launcher-theme
 - https://github.com/rumi-chan/Irelia-Theme
@@ -103,7 +103,21 @@ Lưu code và chạy Client là xong.
 
 > Những thứ này được gọi là tài nguyên hay resources.
 
-Trong theme ví dụ trên, các tài nguyên được người làm theme tạo sẵn và host trên máy chủ của họ. Bạn hoàn toàn có thể thay thế chúng bằng cái khác theo ý thích. Tuy nhiên thay vì phải host các tài nguyên lên mạng, bạn hoàn toàn có thể dùng trực tiếp trong máy.
+Trong theme ví dụ trên, các tài nguyên được người làm theme tạo sẵn và host trên máy chủ của họ. Bạn hoàn toàn có thể thay thế chúng bằng cái khác theo ý thích.
+
+Để sử dụng nhanh hình ảnh, bạn có thể copy nội dung hình ảnh và dán nó vào **Imgur** hay bất kỳ dịch vụ lưu trữ ảnh tương tự.
+
+<br>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/38210249/212792017-92b03178-088e-45d4-8082-343870a5640b.png" />
+</p>
+<br>
+
+Đối với các tài nguyên được lưu trữ trên **GitHub**, bạn nên sử dụng thông qua [RawGitHack](https://raw.githack.com/) để tránh bị chặn.
+
+<br>
+
+Từ phiên bản **0.5a** trở trở lên, bạn hoàn toàn có thể sử dụng trực tiếp resources trong máy.
 
 1. Đầu tiên hãy tạo một thư mục có tên là **assets** ngay cạnh thư mục **plugins**.
 2. Cho các tài nguyên mà bạn mong muốn vào.
