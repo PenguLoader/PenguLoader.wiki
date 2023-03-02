@@ -1,5 +1,10 @@
 <br>
 
+### Hiện tại các phiên bản từ v0.6.0 trở về trước đều đã bị gỡ để chuẩn bị cho v1.0.1, thời gian ra mắt dự kiến vào ngày 4/3/2023.
+
+---
+<br>
+
 Tương tự như mod skin, việc thay đổi/tinh chỉnh giao diện Client chỉ bạn có thể nhìn thấy.<br>
 Tuy nhiên nó thực sự hữu ích cho những ai thích cá nhân hóa, hay chơi trực tiếp cùng bạn bè... 😎
 
