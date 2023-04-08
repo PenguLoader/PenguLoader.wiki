@@ -1,6 +1,9 @@
 <br>
 
-### Hiện tại các phiên bản từ v0.6.0 trở về trước đều đã bị gỡ để chuẩn bị cho v1.0.1, thời gian ra mắt dự kiến vào ngày 4/3/2023.
+**League Loader** đã được đổi tên thành **Pengu Loader**. Phần hướng dẫn này có thể không hoạt động, vui lòng nhập hội Discord cùng chúng tôi để tải bản mới nhất và nhận các thông báo cập nhật cũng như giải đáp về các thắc mắc của bạn.
+
+👉 [Discord](https://chat.pengu.lol)<br>
+👉 [Homepage](https://pengu.lol)
 
 ---
 <br>
